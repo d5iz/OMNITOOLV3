@@ -1,4 +1,8 @@
 # OMNITOOLV3
+
+ye nga js dont skid nd shi
+the user is omni and the password is pass
+
 Features
  ╔══════════════════════════════════════════╗
  ║                DISCORD                   ║
